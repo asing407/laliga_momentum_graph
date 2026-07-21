@@ -1,0 +1,26 @@
+# Environment secrets (matches .env in any subfolder: backend, frontend, ingestion)
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+dist/
+.output/
+.vercel/
+.nitro/
+.vite/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
